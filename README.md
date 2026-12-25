@@ -1,6 +1,8 @@
 
 # 🧠 AI-Powered Technical Interview Prepper
 
+> Based on the original `ai-interviewer` project by [siddhantsaxenaofficial](https://github.com/siddhantsaxenaofficial).
+
 A full-stack application designed to simulate real-world technical interviews. It allows users to practice answering conceptual and coding questions verbally and programmatically, receiving instant, AI-driven feedback on their performance.
 
 ## ✨ Key Features
