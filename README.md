@@ -26,6 +26,10 @@ A full-stack application designed to simulate real-world technical interviews. I
 
 * **Secure Authentication**: JWT-based user login and registration.
 
+* **Resume Analyzer** (added in this version): Compares a resume PDF with a job description and shows a
+  match score, missing skills and practice questions. Plain Python calculates the score; Mistral reads the
+  job text and writes the questions. The resume file itself is never saved.
+
 ---
 
 ## 🛠️ Tech Stack

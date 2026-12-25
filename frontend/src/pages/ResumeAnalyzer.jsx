@@ -20,6 +20,15 @@ const SkillList = ({ title, skills, colour, empty }) => (
   </div>
 );
 
+const copyQuestions = async (questions) => {
+  try {
+    await navigator.clipboard.writeText(questions.map((question, index) => `${index + 1}. ${question}`).join('\n'));
+    toast.success('Questions copied');
+  } catch {
+    toast.error('Could not copy the questions.');
+  }
+}
+
 const Result = ({ analysis }) => (
   <section aria-label='Analysis result' className={`${cardClass} p-6 sm:p-8 space-y-6`}>
     <div>
@@ -36,7 +45,10 @@ const Result = ({ analysis }) => (
     <p className='text-sm text-slate-600'>Only add a missing skill to your resume if you really have it.</p>
     {analysis.questions.length > 0 && (
       <div>
-        <h3 className='text-sm font-bold text-slate-700 mb-2'>Questions to practise</h3>
+        <div className='flex items-center justify-between gap-4 mb-2'>
+          <h3 className='text-sm font-bold text-slate-700'>Questions to practise</h3>
+          <button type='button' onClick={() => copyQuestions(analysis.questions)} className='text-sm font-semibold text-teal-700 hover:underline'>Copy questions</button>
+        </div>
         <ol className='list-decimal pl-5 space-y-2 text-sm text-slate-700'>
           {analysis.questions.map((question, index) => <li key={index}>{question}</li>)}
         </ol>
