@@ -71,7 +71,7 @@ A full-stack application designed to simulate real-world technical interviews. I
 ### 1. Clone the Repository
 
 ```bash
-git clone https://github.com/siddhantsaxenaofficial/ai-interviewer.git
+git clone https://github.com/vishal9650936756/ai-interviewer.git
 cd ai-interviewer
 
 ```
