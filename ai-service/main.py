@@ -11,6 +11,7 @@ from typing import Optional
 import ollama
 import whisper
 from pydub import AudioSegment
+from resume_routes import router as resume_router
 
 load_dotenv()
 
@@ -27,6 +28,7 @@ app.add_middleware(
     allow_methods=["*"],
     allow_headers=["*"],
 )
+app.include_router(resume_router)
 
 WHISPER_MODEL=None
 

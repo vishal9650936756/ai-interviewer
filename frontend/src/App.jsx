@@ -10,6 +10,7 @@ import Dashboard from './pages/Dashboard';
 import Profile from './pages/Profile';
 import InterviewRunner from './pages/InterviewRunner';
 import SessionReview from './pages/SessionReview';
+import ResumeAnalyzer from './pages/ResumeAnalyzer';
 import NotFound from './pages/NotFound';
 
 const App = () => {
@@ -24,6 +25,7 @@ const App = () => {
           <Route path='/' element={<PrivateRoute />}>
             <Route path='/' element={<Dashboard />} />
             <Route path='/profile' element={<Profile />} />
+            <Route path='/resume' element={<ResumeAnalyzer />} />
             <Route path='/interview/:sessionId' element={<InterviewRunner />} />
             <Route path="/review/:sessionId" element={<SessionReview />} />
           </Route>

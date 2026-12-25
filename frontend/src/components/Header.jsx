@@ -33,6 +33,7 @@ const Header = () => {
         <nav className="hidden md:flex items-center space-x-6">
           {user ? (<>
             <Link to="/" className={`text-sm font-bold uppercase tracking-widest transition-all ${isActive('/') ? 'text-teal-400 border-b-2 border-teal-500' : 'text-slate-400 hover:text-white border-b-2 border-transparent'}`}>Dashboard</Link>
+            <Link to="/resume" className={`text-sm font-bold uppercase tracking-widest transition-all ${isActive('/resume') ? 'text-teal-400 border-b-2 border-teal-500' : 'text-slate-400 hover:text-white border-b-2 border-transparent'}`}>Resume</Link>
             <Link to="/profile" className={`text-sm font-bold uppercase tracking-widest transition-all ${isActive('/profile') ? 'text-teal-400 border-b-2 border-teal-500' : 'text-slate-400 hover:text-white border-b-2 border-transparent'}`}>Profile</Link>
             <div className="flex items-center space-x-2 bg-slate-800/50 px-4 py-1.5 rounded-full border border-slate-700">
               <div className="w-2 h-2 bg-green-500 rounded-full animate-pulse"></div>
@@ -67,6 +68,7 @@ const Header = () => {
                    <span className="text-lg font-black uppercase tracking-tighter text-slate-200">{user.name}</span>
                 </div>
                 <Link to="/" onClick={() => setIsMenuOpen(false)} className={`block py-4 text-xl font-black uppercase tracking-widest border-b border-slate-800 ${isActive('/') ? 'text-teal-400' : 'text-slate-400'}`}>Dashboard</Link>
+                <Link to="/resume" onClick={() => setIsMenuOpen(false)} className={`block py-4 text-xl font-black uppercase tracking-widest border-b border-slate-800 ${isActive('/resume') ? 'text-teal-400' : 'text-slate-400'}`}>Resume</Link>
                 <Link to="/profile" onClick={() => setIsMenuOpen(false)} className={`block py-4 text-xl font-black uppercase tracking-widest border-b border-slate-800 ${isActive('/profile') ? 'text-teal-400' : 'text-slate-400'}`}>Profile</Link>
                 <button onClick={onLogout} className="w-full mt-6 bg-rose-600 hover:bg-rose-700 text-white py-4 rounded-2xl font-black uppercase tracking-widest shadow-xl active:scale-95 transition-all">Logout</button>
               </>
